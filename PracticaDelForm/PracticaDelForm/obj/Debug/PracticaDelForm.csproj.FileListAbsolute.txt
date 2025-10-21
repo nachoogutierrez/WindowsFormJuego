@@ -1,0 +1,11 @@
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\obj\Debug\PracticaDelForm.csproj.AssemblyReference.cache
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\obj\Debug\PracticaDelForm.Form1.resources
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\obj\Debug\PracticaDelForm.Properties.Resources.resources
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\obj\Debug\PracticaDelForm.csproj.GenerateResource.cache
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\obj\Debug\PracticaDelForm.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\bin\Debug\PracticaDelForm.exe.config
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\bin\Debug\PracticaDelForm.exe
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\bin\Debug\PracticaDelForm.pdb
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\obj\Debug\PracticaDelForm.exe
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\obj\Debug\PracticaDelForm.pdb
+C:\Users\LENOVO\source\repos\PracticaDelForm\PracticaDelForm\obj\Debug\PracticaDelForm.exe.config
